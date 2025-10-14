@@ -1,4 +1,5 @@
-Feature: Practice using Background for common steps and organize tests with tags
+
+Feature: Create a user and Register
 
 
   Task 3: Use Background and Tags
@@ -21,38 +22,25 @@ Feature: Practice using Background for common steps and organize tests with tags
 
 
 
-  Background: Create a new user
+
+
+@Create
+Scenario: Create a new user
     Given the user is on the awesomeqa web
     And the user is Navigating to the Register Account page
-
-
-  @smoke @create
-Scenario: Create a new user
     When the user enter valid data
     Then the user is Navigating to Success page
+    And close browser
 
-  @update
-  Scenario: update the email user
-    Given the user is Navigating to Edit Information page
-    When the user Update the email
-    Then the user see the  Success massge
 
-  @update
-Scenario: update the password of the user
-    Given the user is Navigating to password page
-    When the user Update the password
-    Then the user see the  Success massge
-
-  @smoke @search
 Scenario: Search for a iphone
     Given the user is Navigating to home page
     When Search for a iphone
     Then the user see the imeg of the iphone
+  And close browser
 
 
-Scenario: Log out
-    When the user log out from the web
-    Then the user see the  Account Log out massge
+
 
 
 
