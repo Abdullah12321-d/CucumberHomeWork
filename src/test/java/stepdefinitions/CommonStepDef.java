@@ -62,6 +62,14 @@ public class CommonStepDef {
                     AWLoginPage.enterLogPassword(ConfigReader.getProperty("aw_upPassword"));
                     AWLoginPage.clickLogin();
                 }
+                    if (waitForError(wait, AWLoginPage)){
+                        AWLoginPage.emailAddress.clear();
+                        AWLoginPage.password.clear();
+                        AWLoginPage.enterLogEamil(ConfigReader.getProperty("aw_email"));
+                        AWLoginPage.enterLogPassword(ConfigReader.getProperty("aw_upPassword"));
+                        AWLoginPage.clickLogin();
+
+                }
             }
 
         } catch (Exception e) {

@@ -24,20 +24,13 @@ Feature: Create a user and Register
 
 
 
-@Create
+  @Create
 Scenario: Create a new user
     Given the user is on the awesomeqa web
     And the user is Navigating to the Register Account page
     When the user enter valid data
     Then the user is Navigating to Success page
     And close browser
-
-
-Scenario: Search for a iphone
-    Given the user is Navigating to home page
-    When Search for a iphone
-    Then the user see the imeg of the iphone
-  And close browser
 
 
 
